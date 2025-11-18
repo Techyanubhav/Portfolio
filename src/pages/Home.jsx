@@ -98,7 +98,7 @@ function Home() {
           <a className="icon" href="https://leetcode.com/TechyAnubhav" target="_blank" rel="noopener noreferrer">
             <motion.img whileHover={{ scale: 1.2 }} src={leetcode} alt="LeetCode" width="70" height="70" />
           </a>
-          <a className="icon" href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noopener noreferrer">
+          <a className="icon" href="https://www.linkedin.com/in/anubhav-sahu-980b29253/" target="_blank" rel="noopener noreferrer">
             <motion.img whileHover={{ scale: 1.2 }} src={linkedin} alt="LinkedIn" width="70" height="70" />
           </a>
         </motion.div>
